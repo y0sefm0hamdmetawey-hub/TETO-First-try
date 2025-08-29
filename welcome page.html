@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="وكالة تعريفية تقدم خدمات متميزة.">
+    <title>وكالة تعريفية</title>
+    <style>
+        :root {
+            --primary-color: #00ffcc; /* اللون الأساسي */
+            --secondary-color: #ff007f; /* اللون الثانوي */
+            --background-color: #1a1a1a; /* لون الخلفية */
+            --text-color: #ffffff; /* لون النص */
+            --button-color: #1a1a1a; /* لون الأزرار */
+            --button-hover-color: #00cc99; /* لون الأزرار عند التمرير */
+            --border-radius: 10px; /* حواف مدوّرة */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            box-shadow: 0 4px 20px rgba(0, 255, 204, 0.5);
+            border-radius: var(--border-radius);
+            background-color: #222;
+        }
+
+        .left-column {
+            flex: 1;
+            padding: 20px;
+            border-right: 2px solid var(--primary-color);
+        }
+
+        .right-column {
+            flex: 1;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px var(--primary-color);
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .profile-image {
+            width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.5);
+        }
+
+        .button {
+            display: block;
+            background-color: var(--button-color);
+            color: var(--primary-color);
+            padding: 12px;
+            margin: 10px 0;
+            text-align: center;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.2s;
+            font-weight: bold;
+            border: 2px solid var(--primary-color);
+            box-shadow: 0 0 10px var(--primary-color);
+        }
+
+        .button:hover {
+            background-color: var(--button-hover-color);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px var(--button-hover-color);
+        }
+
+        /* تحسين الوصول */
+        .button:focus {
+            outline: 2px solid var(--primary-color);
+        }
+
+        .separate-button {
+            margin-top: 20px; /* إضافة مسافة أعلى الزر المنفصل */
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .left-column {
+                border-right: none;
+                border-bottom: 2px solid var(--primary-color);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- العمود الأيسر -->
+        <div class="left-column">
+            <h1>مرحباً بكم في وكالتنا!</h1>
+            <p>نحن وكالة تعريفية تقدم خدمات متميزة في مجالات متعددة. هدفنا هو تلبية احتياجات عملائنا بأعلى جودة ممكنة.</p>
+            <img src="ahmed.jpg" alt="صورة ملف تعريفي" class="profile-image">
+        </div>
+        
+        <!-- العمود الأيمن -->
+        <div class="right-column">
+            <h2>روابط مفيدة</h2>
+            <a href="https://www.facebook.com/share/17BT6Xwhs2" target="_blank" rel="noopener noreferrer" class="button">Facebook</a>
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="button">الموقع الرئيسي</a>
+            <a href="index-blog" target="_blank" rel="noopener noreferrer" class="button">المدوّنة</a>
+            <a href="youtube-page" target="_blank" rel="noopener noreferrer" class="button">قناة اليوتيوب</a>
+            <a href="index-zsu" target="_blank" rel="noopener noreferrer" class="button">اذاي ابدا مشروع من الصغر</a>
+            <a href="https://657ahmedteto.github.io/teto-ai-tools.html/" target="_blank" rel="noopener noreferrer" class="button separate-button">أدوات الذكاء الاصطناعي</a>
+        </div>
+    </div>
+</body>
+</html>
